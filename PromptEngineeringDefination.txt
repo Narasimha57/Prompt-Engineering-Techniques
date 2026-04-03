@@ -1,0 +1,15 @@
+1. Prompt Engineering is the skill of asking the AI  in the right way to get the best, most useful answers
+2. Its like giving smart instructions to an AI tool like ChatGPT so it behaves the way you want 
+
+***********Why it Matters***********
+-> Get Smarter help from AI
+-> Save time while studying or job hunting
+-> Build your personal projects or content
+-> even create your own AI-powered tools in the future
+
+------------Tools You can Use--------------
+--> CLaude
+--> ChatGPT
+--> Deepseek
+--> Gemini
+--> Co-Pilot
